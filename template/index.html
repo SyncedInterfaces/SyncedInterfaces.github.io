@@ -43,6 +43,7 @@ document.documentElement.dataset.theme = localStorage.getItem("theme") || (match
 </div>
 <script>
 (function () {
+    var DESCRIPTIONS = {{DESCRIPTIONS}};
     var root = document.documentElement;
     var button = document.getElementById("theme-toggle");
     function label() {
@@ -78,11 +79,11 @@ document.documentElement.dataset.theme = localStorage.getItem("theme") || (match
         head.className = "script-head";
         var title = document.createElement("h3");
         title.textContent = titleFrom(file.name);
-        var fileName = document.createElement("p");
-        fileName.className = "script-file";
-        fileName.textContent = file.name;
+        var desc = document.createElement("p");
+        desc.className = "script-desc";
+        desc.textContent = DESCRIPTIONS[file.name] || "";
         head.appendChild(title);
-        head.appendChild(fileName);
+        if (desc.textContent) head.appendChild(desc);
         var code = document.createElement("code");
         code.className = "script-load";
         code.textContent = loadstringFor(file.name);

@@ -4,5 +4,10 @@
     "repoUrl": "https://codeberg.org/Syncedd/Free-Scripts",
     "scriptUrl": "",
     "accent": "#c38185",
-    "discordInvite": "https://discord.gg/syncedd"
+    "discordInvite": "https://discord.gg/syncedd",
+    "descriptions": {
+        "Gambling.lua": "Slots, cases and coinflip games with a coin balance, shop and finishers.",
+        "SyncedHub.lua": "Lightweight hub launcher for browsing and running Synced scripts.",
+        "VoiceChatBypass.lua": "Small overlay to run voice chat without a verified phone number."
+    }
 }
