@@ -43,7 +43,6 @@ document.documentElement.dataset.theme = localStorage.getItem("theme") || (match
 </div>
 <script>
 (function () {
-    var DESCRIPTIONS = {"Gambling.lua": "Currently has Slots, Mines, Cases.", "SyncedHub.lua": "A script that lists all published scripts for easier loading.", "VoiceChatBypass.lua": "A script to bypass vc bans will still get a 5+ minute ban on rejoin or a warning/ban if reported."};
     var root = document.documentElement;
     var button = document.getElementById("theme-toggle");
     function label() {
@@ -59,6 +58,7 @@ document.documentElement.dataset.theme = localStorage.getItem("theme") || (match
     });
 })();
 (function () {
+    var DESCRIPTIONS = {"Gambling.lua": "Currently has Slots, Mines, Cases.", "SyncedHub.lua": "A script that lists all published scripts for easier loading.", "VoiceChatBypass.lua": "A script to bypass vc bans will still get a 5+ minute ban on rejoin or a warning/ban if reported."};
     var REPO = "Syncedd/Free-Scripts";
     var RAW = "https://codeberg.org/" + REPO + "/raw/branch/main/";
     var SOURCE = "https://codeberg.org/" + REPO + "/src/branch/main/";
