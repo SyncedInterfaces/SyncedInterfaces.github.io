@@ -6,8 +6,8 @@
     "accent": "#c38185",
     "discordInvite": "https://discord.gg/syncedd",
     "descriptions": {
-        "Gambling.lua": "Slots, cases and coinflip games with a coin balance, shop and finishers.",
-        "SyncedHub.lua": "Lightweight hub launcher for browsing and running Synced scripts.",
-        "VoiceChatBypass.lua": "Small overlay to run voice chat without a verified phone number."
+        "Gambling.lua": "Currently has Slots, Mines, Cases.",
+        "SyncedHub.lua": "A script that lists all published scripts for easier loading.",
+        "VoiceChatBypass.lua": "A script to bypass vc bans will still get a 5+ minute ban on rejoin or a warning/ban if reported."
     }
 }
