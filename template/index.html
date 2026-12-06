@@ -33,7 +33,7 @@ document.documentElement.dataset.theme = localStorage.getItem("theme") || (match
         <p class="tagline">{{TAGLINE}}</p>
         <div class="actions">
             <a class="button primary" href="#scripts">Scripts</a>
-            <a class="button" href="{{REPO}}" target="_blank" rel="noopener">GitLab</a>
+            <a class="button" href="{{REPO}}" target="_blank" rel="noopener">Codeberg</a>
         </div>
     </section>
     <section id="scripts">
@@ -62,10 +62,9 @@ document.documentElement.dataset.theme = localStorage.getItem("theme") || (match
     });
 })();
 (function () {
-    var REPO = "SyncedInterfaces/Free-Scripts";
-    var PROJECT = encodeURIComponent(REPO);
-    var RAW = "https://gitlab.com/" + REPO + "/-/raw/main/";
-    var SOURCE = "https://gitlab.com/" + REPO + "/-/blob/main/";
+    var REPO = "Syncedd/Free-Scripts";
+    var RAW = "https://codeberg.org/" + REPO + "/raw/branch/main/";
+    var SOURCE = "https://codeberg.org/" + REPO + "/src/branch/main/";
     var list = document.getElementById("script-list");
 
     function titleFrom(name) {
@@ -134,14 +133,14 @@ document.documentElement.dataset.theme = localStorage.getItem("theme") || (match
         files.forEach(function (file) { list.appendChild(card(file)); });
     }
 
-    fetch("https://gitlab.com/api/v4/projects/" + PROJECT + "/repository/tree?ref=main&per_page=100")
+    fetch("https://codeberg.org/api/v1/repos/" + REPO + "/contents/")
         .then(function (response) {
-            if (!response.ok) throw new Error("gitlab");
+            if (!response.ok) throw new Error("codeberg");
             return response.json();
         })
         .then(function (entries) {
-            show(entries.filter(function (entry) {
-                return entry.type === "blob" && /\.lua$/i.test(entry.name);
+            show((Array.isArray(entries) ? entries : []).filter(function (entry) {
+                return (entry.type === "file" || entry.name) && /\.lua$/i.test(entry.name);
             }));
         })
         .catch(function () {
