@@ -8,6 +8,6 @@
     "descriptions": {
         "Gambling.lua": "Currently has Slots, Mines, Cases.",
         "SyncedHub.lua": "A script that lists all published scripts for easier loading.",
-        "VoiceChatBypass.lua": "A script to bypass vc bans will still get a 5+ minute ban on rejoin or a warning/ban if reported."
+        "VoiceChatBypass.lua": "A voice chat bypass with two methods. Swearing while bypassed can still get you banned after rejoining."
     }
 }
