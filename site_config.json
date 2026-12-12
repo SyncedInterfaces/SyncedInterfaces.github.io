@@ -6,7 +6,7 @@
     "accent": "#c38185",
     "discordInvite": "https://discord.gg/ssync",
     "descriptions": {
-        "SyncedHub.lua": "A script that lists all published scripts for easier loading.",
+        "SyncHub.lua": "A script that lists all published scripts for easier loading.",
         "VoiceChatBypass.lua": "A voice chat bypass with two methods. Swearing while bypassed can still get you banned after rejoining."
     }
 }
