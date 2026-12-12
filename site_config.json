@@ -4,7 +4,7 @@
     "repoUrl": "https://codeberg.org/amisync/Free-Scripts",
     "scriptUrl": "",
     "accent": "#c38185",
-    "discordInvite": "https://discord.gg/ssync",
+    "discordInvite": "https://discord.gg/syncedd",
     "descriptions": {
         "SyncHub.lua": "A script that lists all published scripts for easier loading.",
         "VoiceChatBypass.lua": "A voice chat bypass with two methods. Swearing while bypassed can still get you banned after rejoining."
